@@ -32,4 +32,4 @@ Players should also remember that losing matches is part of the learning process
 
 Overall, improving your rank requires time and effort. Players who practice regularly, understand the maps, and work with teammates can gradually become more confident and successful in Ranked [[Games Modes/index|mode]].
 
-![tips](https://static0.thegamerimages.com/wordpress/wp-content/uploads/2022/11/sledge4.jpg)
+![[assets/TSledge.png]]

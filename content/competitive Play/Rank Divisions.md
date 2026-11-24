@@ -25,7 +25,7 @@ Most ranks have five smaller divisions. Players move through these divisions by 
 
 ### Rainbow Six Siege Rank Icons
 
-![Icons|272](https://images.steamusercontent.com/ugc/2492271925724900574/0D079AC4927E0CDC512DBD00C2E9FA0C36C1900C/)
+![[assets/Rank Icons.png|374]]
 
 >*The competitive rank divisions in Rainbow Six Siege.*
 

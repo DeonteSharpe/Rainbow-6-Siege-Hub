@@ -16,7 +16,7 @@ The defending team must protect the bomb sites, prevent the defuser from being p
 
 Players switch between attacking and defending during the match, which means they need to understand both sides of the game.
 
-![Ranked|652](https://static0.hardcoregamerimages.com/wordpress/wp-content/uploads/2025/06/r6siegex1.jpg?q=49&fit=crop&w=825&dpr=2)
+![[assets/Teamwork.png]]
 
 ### Preparing for Ranked Mode
 

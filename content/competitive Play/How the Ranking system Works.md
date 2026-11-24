@@ -12,7 +12,7 @@ Ranked Points determine a player's visible rank in Rainbow Six Siege. When playe
 
 The game also uses a skill rating system to help match players against opponents with similar competitive abilities. This rating is different from the visible rank that players see on their profiles.
 
-![Rank System|535](https://cf.preview.redd.it/ranked-3-0-starter-guide-v0-oxmf4mjd6j5h1.png?width=1080&crop=smart&auto=webp&s=a8850dc58f820b98b874232624e7fd1730fca271)
+![[assets/Rank3.0 Starter Guide.png|585]]
 
 ### Why the Ranking System Matters
 

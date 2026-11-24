@@ -17,7 +17,7 @@ For example, if a defender notices an attacker entering through a window, they c
 
 ### Faze Clan
 
-![Faze](https://i.eurosport.com/2026/08/15/image-ea6d0cd9-117d-4fbf-8eca-bbe14606c914-85-2560-1440.jpeg)
+![[assets/Faze Clan.png|665]]
 
 >*2026 Rainbow 6 Siege Champions*
 
