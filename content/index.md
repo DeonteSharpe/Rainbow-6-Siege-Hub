@@ -14,7 +14,7 @@ The goal of Rainbow 6 Siege Hub is to keep information organized, easy to find, 
 * [[Operator Guied/index|Operator Guide]]
 * [[Games Modes/index|Game Modes]]
 * [[competitive Play/index|Competitive Play]]
-* [[Abilities/index|Gadgets]]
+* [[Abilities/index|Abilities]]
 
 ---
 
