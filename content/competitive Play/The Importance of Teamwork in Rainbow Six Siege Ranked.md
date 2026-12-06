@@ -27,7 +27,7 @@ Players can improve their teamwork by following these tips:
 
 - Give clear callouts about enemy locations.
 - Use cameras and drones to gather information.
-- Choose [[Operator Guied/index|operators]] that support the team's strategy.
+- Choose [[Operators/index|operators]] that support the team's strategy.
 - Help teammates defend or attack objectives.
 - Avoid blaming teammates when mistakes happen.
 - Stay focused on winning rounds instead of only getting eliminations.
