@@ -3,11 +3,11 @@ title: Armor Panel
 ---
 #### Description
 
-Castle's Armor Panel is an in-game defensive ability involving reinforced barricades that restrict access. It supports the defending team's efforts to maintain control of the map and protect the objective. Its effectiveness depends on how well players coordinate its use with the rest of their team's equipment.
+>Castle's Armor Panel is an in-game defensive ability involving reinforced barricades that restrict access. It supports the defending team's efforts to maintain control of the map and protect the objective. Its effectiveness depends on how well players coordinate its use with the rest of their team's equipment.
 
 #### How It Works
 
-Castle installs protective panels across doors and windows, replacing ordinary barricades with stronger barriers. This ability gives the defending team additional options during the round and can influence how attackers approach the objective. Players should consider its limitations when deciding when and where to use it.
+>Castle installs protective panels across doors and windows, replacing ordinary barricades with stronger barriers. This ability gives the defending team additional options during the round and can influence how attackers approach the objective. Players should consider its limitations when deciding when and where to use it.
 
 #### Primary Purpose
 

@@ -8,7 +8,7 @@ Improving your rank in Rainbow Six Siege takes practice, patience, and an unders
 
 ## Learning the Maps
 
-One of the best ways to improve is by learning the different [[Map Knowledge/index|maps]]. Knowing the locations of bomb sites, staircases, cameras, and common entry points can help players make better decisions.
+One of the best ways to improve is by learning the different [[Maps/index|maps]]. Knowing the locations of bomb sites, staircases, cameras, and common entry points can help players make better decisions.
 
 For example, understanding where attackers usually enter a building can help defenders prepare traps or reinforce important walls.
 
