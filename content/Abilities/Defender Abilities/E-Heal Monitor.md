@@ -36,3 +36,14 @@ title: E-Heal Monitor
 - Cannot prevent elimination from headshots.
 - Medical support is lost when Doc is eliminated.
 - Self-healing requires time and interrupts weapon usage.
+
+![[r6-e-heal-monitor-device.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Doc|Operator profile: Doc]]
+- [[references|References]]

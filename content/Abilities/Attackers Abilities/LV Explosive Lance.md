@@ -29,3 +29,12 @@ title: LV Explosive Lance
 - Does not create large reinforced-wall openings.
 
 ![[operator-video-ability-kali.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Kali|Operator profile: Kali]]
+- [[references|References]]

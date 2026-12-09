@@ -26,3 +26,15 @@ title: Rtila Electroclaw
 - Vulnerable to EMPs.
 - Can be destroyed.
 - Requires suitable objects.
+
+
+![[R6S_Rtila_Electroclaw.png|361]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Kaid|Operator profile: Kaid]]
+- [[references|References]]

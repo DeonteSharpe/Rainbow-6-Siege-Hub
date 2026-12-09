@@ -16,3 +16,12 @@ title: Ram
 >She values loyalty and the relationships formed through service.
 
 ![[ram.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/BU-GI Auto Breacher|Unique ability: BU-GI Auto Breacher]]
+- [[references|References]]

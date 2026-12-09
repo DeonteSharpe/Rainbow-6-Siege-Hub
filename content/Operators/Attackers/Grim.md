@@ -16,3 +16,12 @@ title: Grim
 >He is highly focused on results and self-reliance.
 
 ![[grim.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Kawan Hive Launcher|Unique ability: Kawan Hive Launcher]]
+- [[references|References]]

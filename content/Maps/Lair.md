@@ -13,5 +13,12 @@ title: Lair
 
 >A three-story competitive environment with numerous entrances and destructible areas, Lair emphasizes vertical play. Armory Hall and the R6 room are among its named spaces.
 
-![[ModernizedMap_Lair_keyart.avif]]
+![[ModernizedMap_Lair_keyart.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

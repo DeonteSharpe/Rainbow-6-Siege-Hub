@@ -16,3 +16,12 @@ title: Thatcher
 >He is pragmatic and skeptical of excessive dependence on technology.
 
 ![[thatcher.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/E.G.S. Disruptor|Unique ability: E.G.S. Disruptor]]
+- [[references|References]]

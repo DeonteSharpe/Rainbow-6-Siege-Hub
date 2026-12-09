@@ -16,3 +16,12 @@ title: Solis
 >Her characterization emphasizes curiosity and a desire to understand the evidence behind events. Her investigative background is central to her professional identity.
 
 ![[solis.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/SPEC-IO Electro-Sensor|Unique ability: SPEC-IO Electro-Sensor]]
+- [[references|References]]

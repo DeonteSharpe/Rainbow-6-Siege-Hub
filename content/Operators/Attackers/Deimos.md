@@ -16,3 +16,12 @@ title: Deimos
 >His hostility reflects a rigid belief about what Rainbow should represent.
 
 ![[deimos.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/DeathMARK Tracker|Unique ability: DeathMARK Tracker]]
+- [[references|References]]

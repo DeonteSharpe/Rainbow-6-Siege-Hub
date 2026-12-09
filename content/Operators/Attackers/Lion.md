@@ -16,3 +16,12 @@ title: Lion
 >His faith and desire to make amends are central to his personal development.
 
 ![[lion.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/EE-ONE-D|Unique ability: EE-ONE-D]]
+- [[references|References]]

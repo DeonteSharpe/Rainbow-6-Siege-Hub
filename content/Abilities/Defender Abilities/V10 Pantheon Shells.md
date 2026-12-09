@@ -26,3 +26,15 @@ title: V10 Pantheon Shells
 - Only one shell is active.
 - Inactive shell can be destroyed.
 - Losing the active shell eliminates her.
+
+
+![[pantheon shells.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Skopós|Operator profile: Skopós]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Vigil
 >He is portrayed as intensely private and uncomfortable with attention. His history helps explain his guarded manner and difficulty discussing his past.
 
 ![[vigil.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/ERC-7|Unique ability: ERC-7]]
+- [[references|References]]

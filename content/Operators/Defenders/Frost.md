@@ -16,3 +16,12 @@ title: Frost
 >She is characterized by self-reliance and a methodical approach to problems. Her outdoor interests provide an important connection between her personal life and professional career.
 
 ![[frost.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Welcome Mat|Unique ability: Welcome Mat]]
+- [[references|References]]

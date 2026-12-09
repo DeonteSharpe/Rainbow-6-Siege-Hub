@@ -16,3 +16,12 @@ title: Clash
 >Her story explores the complicated relationship between protest, authority and public safety. She is outspoken and willing to challenge colleagues when she disagrees with them.
 
 ![[clash.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/CCE Shield|Unique ability: CCE Shield]]
+- [[references|References]]

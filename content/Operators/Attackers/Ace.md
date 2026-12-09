@@ -16,3 +16,12 @@ title: Ace
 >He seeks recognition for his rescue work and carefully cultivates his public image.
 
 ![[ace.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/S.E.L.M.A. Aqua Breacher|Unique ability: S.E.L.M.A. Aqua Breacher]]
+- [[references|References]]

@@ -29,3 +29,12 @@ title: Shock Drone
 - Requires time to navigate and identify targets.
 
 ![[R6S_Shock_Drone.png|493]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Twitch|Operator profile: Twitch]]
+- [[references|References]]

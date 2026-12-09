@@ -12,9 +12,16 @@ title: Rainbow 6 Siege Hub
 > Click down here to visit other pages.
 * [[Maps/index|Maps]]
 * [[Operators/index|Operators]]
-* [[Games Modes/index|Game Modes]]
+* [[Game Modes/index|Game Modes]]
 * [[competitive Play/index|Competitive Play]]
 * [[Abilities/index|Abilities]]
 
 ---
 
+---
+
+#### Related Pages and Navigation
+
+- [[references|References]]
+- [[about|about]]
+- [[references|references]]

@@ -29,3 +29,12 @@ title: Cluster Charge
 - Defensive equipment can interfere with its deployment.
 
 ![[R6-operators-gadget-fuze.png|547]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Fuze|Operator profile: Fuze]]
+- [[references|References]]

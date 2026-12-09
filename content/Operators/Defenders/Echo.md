@@ -16,3 +16,12 @@ title: Echo
 >He is portrayed as highly independent and more comfortable with technical work than conventional social expectations. His curiosity and confidence are important aspects of his personality.
 
 ![[echo.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Yokai Drone|Unique ability: Yokai Drone]]
+- [[references|References]]

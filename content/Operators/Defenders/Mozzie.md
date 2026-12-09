@@ -16,3 +16,12 @@ title: Mozzie
 >He is energetic, competitive and fond of taking risks. His friendship with Gridlock is a notable connection within the Australian operator group.
 
 ![[mozzie.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Pest Launcher|Unique ability: Pest Launcher]]
+- [[references|References]]

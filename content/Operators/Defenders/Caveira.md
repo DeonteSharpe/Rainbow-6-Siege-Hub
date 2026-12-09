@@ -16,3 +16,12 @@ title: Caveira
 >Her independent attitude and willingness to challenge authority are recurring elements of her characterization. Her upbringing and police career contribute to her distrust of easy assumptions about people.
 
 ![[caveira.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Silent Step|Unique ability: Silent Step]]
+- [[references|References]]

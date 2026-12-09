@@ -16,3 +16,12 @@ title: Iana
 >She is intellectually curious and persistent when facing obstacles.
 
 ![[iana.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Gemini Replicator|Unique ability: Gemini Replicator]]
+- [[references|References]]

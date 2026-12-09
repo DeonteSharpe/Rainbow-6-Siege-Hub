@@ -30,3 +30,12 @@ title: Tactical Breaching Hammer
 
 
 ![[sledges-tactical-hammer.png|284]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Sledge|Operator profile: Sledge]]
+- [[references|References]]

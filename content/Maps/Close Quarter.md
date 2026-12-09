@@ -15,3 +15,10 @@ title: Close Quarter
 
 ![[R6S_Close_Quarter.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

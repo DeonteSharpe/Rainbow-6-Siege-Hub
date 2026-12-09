@@ -16,3 +16,12 @@ title: Mute
 >He is portrayed as reserved and highly focused, preferring practical results to unnecessary conversation. His youth and academic background distinguish him from many veteran colleagues.
 
 ![[mute.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Signal Disruptor|Unique ability: Signal Disruptor]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Skopós
 >Her story emphasizes experience, adaptation and continued professional purpose after injury. She brings the perspective of a veteran who remembers Rainbow's earlier operations.
 
 ![[skopos.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/V10 Pantheon Shells|Unique ability: V10 Pantheon Shells]]
+- [[references|References]]

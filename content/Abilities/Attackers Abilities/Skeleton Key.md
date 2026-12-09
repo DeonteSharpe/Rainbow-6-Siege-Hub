@@ -29,3 +29,12 @@ title: Skeleton Key
 - Destruction can reveal Buck's location.
 
 ![[Skeleton_Keys.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Buck|Operator profile: Buck]]
+- [[references|References]]

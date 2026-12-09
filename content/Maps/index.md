@@ -9,9 +9,16 @@ title: Map Knowledge
 
 >This section provides information about the maps, including their layouts to help players improve their map knowledge. Whether you're a beginner or an experienced player, learning the maps is an important part of becoming better at Rainbow Six Siege.
 
-| [[Bank]]          | [[Border]]         | [[Calypso Casino]]  | [[Chalet]]   | [[Close Quarter]] | [[Clubhouse]]          | [[Coastline]]        |
-| ----------------- | ------------------ | ------------------- | ------------ | ----------------- | ---------------------- | -------------------- |
-| [[Consulate]]     | [[Emerald Plains]] | [[Favela]]          | [[Fortress]] | [[Hereford Base]] | [[House]]              | [[Kafe Dostoyevsky]] |
-| [[Kanal]]         | [[Lair]]           | [[Nighthaven Labs]] | [[Oregon]]   | [[Outback]]       | [[Presidential Plane]] | [[Skyscraper]]       |
-| [[Stadium Alpha]] | [[Stadium Bravo]]  | [[Theme Park]]      | [[Tower]]    | [[Villa]]         | [[Yacht]]              |                      |
+| [[Bank]]           | [[Border]]          | [[Calypso Casino]] | [[Chalet]]        | [[Close Quarter]]      | [[Clubhouse]]        | [[Coastline]]     |
+| ------------------ | ------------------- | ------------------ | ----------------- | ---------------------- | -------------------- | ----------------- |
+| [[Emerald Plains]] | [[Favela]]          | [[Fortress]]       | [[Hereford Base]] | [[House]]              | [[Kafe Dostoyevsky]] | [[Kanal]]         |
+| [[Lair]]           | [[Nighthaven Labs]] | [[Oregon]]         | [[Outback]]       | [[Presidential Plane]] | [[Skyscraper]]       | [[Stadium Alpha]] |
+| [[Stadium Bravo]]  | [[Theme Park]]      | [[Tower]]          | [[Villa]]         | [[Yacht]]              |                      |                   |
 ![[Select maps.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[references|References]]

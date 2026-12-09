@@ -16,3 +16,12 @@ title: Tachanka
 >He is portrayed as experienced, outspoken and attached to military traditions. His long career gives him a perspective distinct from younger operators.
 
 ![[tachanka.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Shumikha Launcher|Unique ability: Shumikha Launcher]]
+- [[references|References]]

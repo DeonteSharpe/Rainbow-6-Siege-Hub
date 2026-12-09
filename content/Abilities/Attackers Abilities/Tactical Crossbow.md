@@ -29,3 +29,12 @@ title: Tactical Crossbow
 - Smoke does not provide physical protection.
 
 ![[R6-operators-gadget-capitao.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Capitão|Operator profile: Capitão]]
+- [[references|References]]

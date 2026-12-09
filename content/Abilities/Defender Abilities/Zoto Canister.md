@@ -26,3 +26,15 @@ title: Zoto Canister
 - Effects are temporary.
 - Can interfere with friendly equipment.
 - Limited supply.
+
+
+![[R6S_Zoto_Canister.webp|233]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Tubarão|Operator profile: Tubarão]]
+- [[references|References]]

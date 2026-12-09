@@ -26,8 +26,17 @@ Some players are excellent at aiming, while others are better at gathering infor
 - Losing matches can decrease RP.
 - Matchmaking considers player skill.
 - Players progress through different rank divisions.
-- [[The Importance of Teamwork in Rainbow Six Siege Ranked|Teamwork]] and communication can improve match results.
+- [[competitive Play/The Importance of Teamwork in Rainbow Six Siege Ranked|Teamwork]] and communication can improve match results.
 
 > Your rank shows your competitive progress, but improving your skills is what makes you a better player.
 
-Overall, the ranking system encourages players to continue [[Understanding Ranked Mode|learning]], practicing, and [[Tips for Improving Your Rank in Rainbow Six Siege|improving]] their performance.
+Overall, the ranking system encourages players to continue [[competitive Play/Understanding Ranked Mode|learning]], practicing, and [[competitive Play/Tips for Improving Your Rank in Rainbow Six Siege|improving]] their performance.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[competitive Play/index|Competitive Play]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

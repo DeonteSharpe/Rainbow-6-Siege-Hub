@@ -16,3 +16,12 @@ title: Denari
 >A reliable individual psychological summary could not be established.
 
 ![[denari.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/T.R.I.P. Connector|Unique ability: T.R.I.P. Connector]]
+- [[references|References]]

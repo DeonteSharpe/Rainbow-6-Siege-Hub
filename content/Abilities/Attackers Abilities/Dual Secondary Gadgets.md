@@ -29,3 +29,12 @@ title: Dual Secondary Gadgets
 - Cannot specialize as deeply as certain dedicated operators.
 
 ![[R6S_NewBlood_OperatorGameplay_YT__striker.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Striker|Operator profile: Striker]]
+- [[references|References]]

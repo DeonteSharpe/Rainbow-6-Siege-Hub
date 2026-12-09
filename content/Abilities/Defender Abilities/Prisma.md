@@ -26,3 +26,14 @@ title: Prisma
 - Holograms do not move.
 - Projectors can be destroyed.
 - Experienced players may recognize decoys.
+
+![[Prisma.png|425]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Alibi|Operator profile: Alibi]]
+- [[references|References]]

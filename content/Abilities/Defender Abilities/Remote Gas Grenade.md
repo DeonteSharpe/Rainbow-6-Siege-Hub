@@ -26,3 +26,15 @@ title: Remote Gas Grenade
 - Limited charges.
 - Gas expires.
 - Can harm teammates.
+
+
+![[assets/Defenders gadgets/Smoke.png|431]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Smoke|Operator profile: Smoke]]
+- [[references|References]]

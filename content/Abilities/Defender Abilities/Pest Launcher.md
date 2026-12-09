@@ -26,3 +26,14 @@ title: Pest Launcher
 - Pests can be destroyed.
 - Requires eligible drones.
 - Captured drones remain vulnerable.
+
+![[Pest Launche.png|368]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Mozzie|Operator profile: Mozzie]]
+- [[references|References]]

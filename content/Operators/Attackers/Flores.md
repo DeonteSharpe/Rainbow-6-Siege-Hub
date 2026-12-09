@@ -16,3 +16,12 @@ title: Flores
 >He combines a rebellious outlook with loyalty to those close to him.
 
 ![[flores.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/RCE-Ratero Charge|Unique ability: RCE-Ratero Charge]]
+- [[references|References]]

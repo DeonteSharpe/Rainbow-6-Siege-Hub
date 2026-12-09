@@ -29,3 +29,12 @@ title: Gemini Replicator
 - Cannot directly damage opponents.
 
 ![[r6s-operator-video-ability-iana.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Iana|Operator profile: Iana]]
+- [[references|References]]

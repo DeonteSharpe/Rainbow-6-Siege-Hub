@@ -16,3 +16,12 @@ title: Nøkk
 >Her secrecy is a defining element of her official characterization.
 
 ![[nokk.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/HEL Presence Reduction|Unique ability: HEL Presence Reduction]]
+- [[references|References]]

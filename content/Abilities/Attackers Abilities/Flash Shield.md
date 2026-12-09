@@ -29,3 +29,12 @@ title: Flash Shield
 - Explosives and defensive gadgets can interrupt his advance.
 
 ![[operator-video-small-blitz.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Blitz|Operator profile: Blitz]]
+- [[references|References]]

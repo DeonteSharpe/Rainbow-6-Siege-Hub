@@ -16,3 +16,12 @@ title: Kali
 >She values independence, excellence and control over her organization.
 
 ![[kali.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/LV Explosive Lance|Unique ability: LV Explosive Lance]]
+- [[references|References]]

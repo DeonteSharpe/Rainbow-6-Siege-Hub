@@ -29,3 +29,12 @@ title: X-KAIROS
 - Requires additional time for activation.
 
 ![[X-kairos-1_compressed-768x393.png|572]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Hibana|Operator profile: Hibana]]
+- [[references|References]]

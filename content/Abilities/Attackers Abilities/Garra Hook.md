@@ -29,3 +29,12 @@ title: Garra Hook
 - Can be countered by defenders watching entry points.
 
 ![[operator-video-ability-amaru.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Amaru|Operator profile: Amaru]]
+- [[references|References]]

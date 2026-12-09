@@ -29,3 +29,12 @@ title: Flip Sight
 - Less flexible in certain close-range encounters.
 
 ![[Glaz_flip_sight.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Glaz|Operator profile: Glaz]]
+- [[references|References]]

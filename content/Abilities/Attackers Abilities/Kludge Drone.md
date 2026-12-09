@@ -29,3 +29,12 @@ title: Kludge Drone
 - Not every defensive gadget can be converted.
 
 ![[Brava-gameplay.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Brava|Operator profile: Brava]]
+- [[references|References]]

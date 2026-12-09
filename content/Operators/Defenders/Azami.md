@@ -16,3 +16,12 @@ title: Azami
 >Her professional identity combines discipline, personal loyalty and an individual sense of style. Her pursuit of answers about Yahata is a central part of her story.
 
 ![[azami.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Kiba Barrier|Unique ability: Kiba Barrier]]
+- [[references|References]]

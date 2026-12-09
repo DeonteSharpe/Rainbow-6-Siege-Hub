@@ -29,3 +29,12 @@ title: Argus Launcher
 - Laser usage is limited by its operating conditions.
   
   ![[r6s-operators-ability-zero.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Zero|Operator profile: Zero]]
+- [[references|References]]

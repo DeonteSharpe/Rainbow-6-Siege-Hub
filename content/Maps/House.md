@@ -13,5 +13,12 @@ title: House
 
 >A familiar suburban residence becomes the setting for a siege. Its destructible environment creates a sense of vulnerability and allows encounters to unfold differently across matches.
 
-![[R6S_House_screenshot.avif]]
+![[R6S_House_screenshot.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

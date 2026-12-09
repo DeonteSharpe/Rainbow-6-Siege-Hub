@@ -16,3 +16,12 @@ title: Rook
 >He is portrayed as enthusiastic and committed to his teammates. His relative youth makes mentorship and professional development important themes in his background.
 
 ![[rook.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Armor Pack|Unique ability: Armor Pack]]
+- [[references|References]]

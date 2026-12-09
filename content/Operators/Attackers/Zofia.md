@@ -16,3 +16,12 @@ title: Zofia
 >She is disciplined and protective, though family expectations have complicated her relationships.
 
 ![[zofia.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/KS79 Lifeline|Unique ability: KS79 Lifeline]]
+- [[references|References]]

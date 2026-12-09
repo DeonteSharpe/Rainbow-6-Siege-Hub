@@ -25,29 +25,29 @@ title: Abilities
 | [[Candela]]                   | [[Cardiac Sensor]]                  |
 | [[Cluster Charge]]            | [[CCE Shield]]                      |
 | [[D.O.M. Panel Launcher]]     | [[Dual Secondary Gadgets - Sentry]] |
-| [[DeathMARK Tracker]]         | [[Entry Denial Device]]             |
-| [[Dual Secondary Gadgets]]    | [[ERC-7]]                           |
-| [[E.G.S. Disruptor]]          | [[Evil Eye]]                        |
-| [[EE-ONE-D]]                  | [[F-NATT Dread Mine]]               |
-| [[Electronics Detector]]      | [[Glance Smart Glasses]]            |
-| [[Exothermic Charge]]         | [[Grzmot Mine]]                     |
-| [[Extendable Shield]]         | [[Gu Mine]]                         |
-| [[Eyenox Model III]]          | [[Horus Lance Launcher]]            |
-| [[Flash Shield]]              | [[Kiba Barrier]]                    |
-| [[Flip Sight]]                | [[Kóna Station]]                    |
-| [[Garra Hook]]                | [[Mag-NET System]]                  |
-| [[Gemini Replicator]]         | [[Pest Launcher]]                   |
-| [[H.U.L.L. Adaptable Shield]] | [[Prisma]]                          |
-| [[HEL Presence Reduction]]    | [[Razorbloom Shell]]                |
+| [[DeathMARK Tracker]]         | [[E-Heal Monitor]]                  |
+| [[Dual Secondary Gadgets]]    | [[Entry Denial Device]]             |
+| [[E.G.S. Disruptor]]          | [[ERC-7]]                           |
+| [[EE-ONE-D]]                  | [[Evil Eye]]                        |
+| [[Electronics Detector]]      | [[F-NATT Dread Mine]]               |
+| [[Exothermic Charge]]         | [[Glance Smart Glasses]]            |
+| [[Extendable Shield]]         | [[Grzmot Mine]]                     |
+| [[Eyenox Model III]]          | [[Gu Mine]]                         |
+| [[Flash Shield]]              | [[Horus Lance Launcher]]            |
+| [[Flip Sight]]                | [[Kiba Barrier]]                    |
+| [[Garra Hook]]                | [[Kóna Station]]                    |
+| [[Gemini Replicator]]         | [[Mag-NET System]]                  |
+| [[H.U.L.L. Adaptable Shield]] | [[Pest Launcher]]                   |
+| [[HEL Presence Reduction]]    | [[Prisma]]                          |
+| [[Jegeo Payload]]             | [[Razorbloom Shell]]                |
 | [[Kawan Hive Launcher]]       | [[Remah Dash]]                      |
 | [[Kludge Drone]]              | [[Remote Gas Grenade]]              |
 | [[KS79 Lifeline]]             | [[Rtila Electroclaw]]               |
-| [[Jegeo Payload]]             | [[Shock Wire]]                      |
-| [[LV Explosive Lance]]        | [[Shumikha Launcher]]               |
-| [[R.O.U. Projector System]]   | [[Signal Disruptor]]                |
-| [[RCE-Ratero Charge]]         | [[Silent Step]]                     |
-| [[S.E.L.M.A. Aqua Breacher]]  | [[SPEC-IO Electro-Sensor]]          |
-| [[Shock Drone]]               | [[E-HEAL MONITOR]]                  |
+| [[LV Explosive Lance]]        | [[Shock Wire]]                      |
+| [[R.O.U. Projector System]]   | [[Shumikha Launcher]]               |
+| [[RCE-Ratero Charge]]         | [[Signal Disruptor]]                |
+| [[S.E.L.M.A. Aqua Breacher]]  | [[Silent Step]]                     |
+| [[Shock Drone]]               | [[SPEC-IO Electro-Sensor]]          |
 | [[Skeleton Key]]              | [[Surya Gate]]                      |
 | [[Soliton Radar Mk. III]]     | [[T.R.I.P. Connector]]              |
 | [[Tactical Breaching Hammer]] | [[V10 Pantheon Shells]]             |
@@ -55,3 +55,11 @@ title: Abilities
 | [[Talon-8 Clear Shield]]      | [[Welcome Mat]]                     |
 | [[Trax Stingers]]             | [[Yokai Drone]]                     |
 | [[X-KAIROS]]                  | [[Zoto Canister]]                   |
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/Defender Abilities/E-Heal Monitor|E-Heal Monitor]]
+- [[references|References]]

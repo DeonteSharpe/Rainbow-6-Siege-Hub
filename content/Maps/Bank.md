@@ -13,4 +13,12 @@ title: Bank
 
 >Team Rainbow has been called to raid a major bank. The focus is on providing a sense of progression for attackers as they make their way through progressively more fortified areas of the building.
 
-![[R6S_Maps_Bank_INT.avif]]
+![[R6S_Maps_Bank_INT.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

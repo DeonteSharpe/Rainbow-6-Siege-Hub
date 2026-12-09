@@ -16,3 +16,12 @@ title: Pulse
 >His personal relationships, particularly with Hibana, are significant in the wider Siege narrative. His story extends beyond his original law enforcement career.
 
 ![[pulse.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Cardiac Sensor|Unique ability: Cardiac Sensor]]
+- [[references|References]]

@@ -27,3 +27,12 @@ title: Kawan Hive Launcher
 - Swarms remain active for a limited period.
 - Defensive electronic equipment can interfere with the ability.
 - Does not directly damage opponents.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Grim|Operator profile: Grim]]
+- [[references|References]]

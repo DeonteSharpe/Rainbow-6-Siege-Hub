@@ -26,3 +26,14 @@ title: Dual Secondary Gadgets - Sentry
 - No exclusive gadget.
 - Limited equipment quantities.
 - Depends on loadout selection.
+
+![[R6S_NewBlood_OperatorGameplay_YT__striker.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Sentry|Operator profile: Sentry]]
+- [[references|References]]

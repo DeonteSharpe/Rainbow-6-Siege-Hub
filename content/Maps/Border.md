@@ -13,4 +13,12 @@ title: Border
 
 >Rainbow assists local law enforcement in recovering control of a border facility. Older and newer structures, outdoor passages and destructible surfaces define its open environment.
 
-![[R6S_Maps_Border.png.avif]]
+![[R6S_Maps_Border.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

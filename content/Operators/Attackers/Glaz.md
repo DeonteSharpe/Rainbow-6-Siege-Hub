@@ -16,3 +16,12 @@ title: Glaz
 >He maintains a creative perspective alongside his military discipline.
 
 ![[glaz.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Flip Sight|Unique ability: Flip Sight]]
+- [[references|References]]

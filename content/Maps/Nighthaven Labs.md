@@ -14,3 +14,11 @@ title: Nighthaven Labs
 >This competitive map depicts Nighthaven's headquarters and research facilities. Numerous access points and destructible surfaces make the environment dynamic and positions difficult to maintain.
 
 ![[Map_Nighthaven.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

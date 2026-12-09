@@ -16,3 +16,12 @@ title: Ela
 >Her relationship with Zofia is shaped by rivalry, family history and differing responses to authority. Independence and creative expression are central to her characterization.
 
 ![[ela.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Grzmot Mine|Unique ability: Grzmot Mine]]
+- [[references|References]]

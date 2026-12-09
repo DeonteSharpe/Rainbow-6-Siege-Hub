@@ -26,3 +26,14 @@ title: Remah Dash
 - Wall destruction can cost health.
 - Limited dash availability.
 - Cannot break reinforced walls.
+
+![[Dash.png|451]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Oryx|Operator profile: Oryx]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Buck
 >He values practical solutions and personal independence.
 
 ![[buck.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Skeleton Key|Unique ability: Skeleton Key]]
+- [[references|References]]

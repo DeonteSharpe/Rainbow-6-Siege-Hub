@@ -26,3 +26,14 @@ title: Armor Pack
 - Requires players to collect armor.
 - Does not prevent damage.
 - Attackers may collect unused plates.
+
+![[ArmorPack.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Rook|Operator profile: Rook]]
+- [[references|References]]

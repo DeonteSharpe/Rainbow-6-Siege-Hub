@@ -16,3 +16,12 @@ title: Capitão
 >His experiences reinforced his determination and concern for his colleagues.
 
 ![[capitao.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Tactical Crossbow|Unique ability: Tactical Crossbow]]
+- [[references|References]]

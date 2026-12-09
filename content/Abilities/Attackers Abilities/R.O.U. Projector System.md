@@ -27,3 +27,12 @@ title: R.O.U. Projector System
 - Does not stop bullets.
 - Has a limited operating duration.
 - Certain observation abilities can counter its effects.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Sens|Operator profile: Sens]]
+- [[references|References]]

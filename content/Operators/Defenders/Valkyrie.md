@@ -16,3 +16,12 @@ title: Valkyrie
 >She is portrayed as driven and highly competitive. Her experience overcoming injury is an important part of her personal history.
 
 ![[valkyrie.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Black Eye|Unique ability: Black Eye]]
+- [[references|References]]

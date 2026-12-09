@@ -26,3 +26,14 @@ title: Kóna Station
 - Can benefit enemies.
 - Can be destroyed.
 - Requires operators to approach.
+
+![[kona station.png|332]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Thunderbird|Operator profile: Thunderbird]]
+- [[references|References]]

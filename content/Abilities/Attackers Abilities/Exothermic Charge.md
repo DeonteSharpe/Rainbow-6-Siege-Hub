@@ -29,3 +29,12 @@ title: Exothermic Charge
 - Has limited charges.
 
 ![[thermite_charge.png|498]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Thermite|Operator profile: Thermite]]
+- [[references|References]]

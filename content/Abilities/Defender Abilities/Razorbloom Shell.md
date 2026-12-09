@@ -26,3 +26,14 @@ title: Razorbloom Shell
 - Can be destroyed.
 - Warning allows escape.
 - Limited supply.
+
+![[Razorbloom-shell.png|389]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Thorn|Operator profile: Thorn]]
+- [[references|References]]

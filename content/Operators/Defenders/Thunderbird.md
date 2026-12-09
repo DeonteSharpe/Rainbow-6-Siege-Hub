@@ -17,3 +17,11 @@ title: Thunderbird
 
 ![[thunderbird.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Kóna Station|Unique ability: Kóna Station]]
+- [[references|References]]

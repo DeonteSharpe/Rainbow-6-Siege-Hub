@@ -16,3 +16,12 @@ title: Ying
 >She is confident and strongly motivated by protecting others.
 
 ![[ying.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Candela|Unique ability: Candela]]
+- [[references|References]]

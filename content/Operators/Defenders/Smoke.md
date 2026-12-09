@@ -16,3 +16,12 @@ title: Smoke
 >He is portrayed as irreverent and willing to take risks. His role as a father adds a personal dimension to a character otherwise known for his unconventional behavior.
 
 ![[smoke.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Remote Gas Grenade|Unique ability: Remote Gas Grenade]]
+- [[references|References]]

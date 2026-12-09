@@ -29,3 +29,12 @@ title: Electronics Detector
 - Restricts IQ to her secondary weapon while scanning.
 
 ![[R6-operators-gadget-iq.png|552]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/IQ|Operator profile: IQ]]
+- [[references|References]]

@@ -15,3 +15,10 @@ title: Consulate
 
 ![[R6Map_Consulate.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

@@ -31,3 +31,12 @@ Solid Snake also possesses an additional ability known as On-Site Procurement, w
 - Recovered equipment depends on available resources.
   
  ![[r6s-solid-snake-gadget.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Solid Snake|Operator profile: Solid Snake]]
+- [[references|References]]

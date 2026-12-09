@@ -14,3 +14,11 @@ title: Fortress
 >A large daylight map centered on a southern Moroccan mudbrick kasbah. Its entrance features two towers and an arch bearing the name Kasbah Sehkra Mania.
 
 ![[fortress.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

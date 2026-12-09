@@ -16,3 +16,12 @@ title: Fuze
 >He is reserved and often expresses himself through his work.
 
 ![[fuze.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Cluster Charge|Unique ability: Cluster Charge]]
+- [[references|References]]

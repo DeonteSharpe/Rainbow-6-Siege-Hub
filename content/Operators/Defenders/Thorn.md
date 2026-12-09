@@ -16,3 +16,12 @@ title: Thorn
 >She is characterized by determination and a strong sense of personal responsibility. Her friendship with Sledge is a notable part of her connections within Rainbow.
 
 ![[thorn.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Razorbloom Shell|Unique ability: Razorbloom Shell]]
+- [[references|References]]

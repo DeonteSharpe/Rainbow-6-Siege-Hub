@@ -13,4 +13,12 @@ title: Clubhouse
 
 >The setting is a biker gang's clubhouse, complete with a bar, gaming tables and leather furnishings. Indoor and outdoor spaces give the venue its distinctive character.
 
-![[R6S_Maps_Clubhouse_INT.avif]]
+![[R6S_Maps_Clubhouse_INT.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

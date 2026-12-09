@@ -26,3 +26,15 @@ title: Grzmot Mine
 - Can be destroyed.
 - Limited supply.
 - Effects are temporary.
+
+
+![[Grzmot.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Ela|Operator profile: Ela]]
+- [[references|References]]

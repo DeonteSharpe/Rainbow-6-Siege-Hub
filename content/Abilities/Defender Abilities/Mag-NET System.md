@@ -26,3 +26,14 @@ title: Mag-NET System
 - Each device has limited use.
 - Redirected effects can harm defenders.
 - Devices can be destroyed.
+
+![[Mag NET.png|323]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Wamai|Operator profile: Wamai]]
+- [[references|References]]

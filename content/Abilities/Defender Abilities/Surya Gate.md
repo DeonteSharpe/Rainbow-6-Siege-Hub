@@ -26,3 +26,15 @@ title: Surya Gate
 - Requires suitable openings.
 - Can be temporarily disabled.
 - Does not stop gunfire.
+
+
+![[Aruni_gate.png|550]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Aruni|Operator profile: Aruni]]
+- [[references|References]]

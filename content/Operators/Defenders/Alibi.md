@@ -16,3 +16,12 @@ title: Alibi
 >Her background makes discretion and adaptability central to her character. Her undercover career also gives her a different perspective on trust and identity from operators with conventional military backgrounds.
 
 ![[alibi.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Prisma|Unique ability: Prisma]]
+- [[references|References]]

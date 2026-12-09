@@ -13,4 +13,12 @@ title: Kafe Dostoyevsky
 
 >An upscale café in central Moscow provides the setting for a Spetsnaz intervention. Its elegant traditional furnishings and luxurious decorations are central to its destructible environment.
 
-![[R6S_Maps_RussianCafe_INT.avif]]
+![[R6S_Maps_RussianCafe_INT.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

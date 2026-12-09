@@ -26,3 +26,14 @@ title: Banshee Sonic Defense
 - Can be destroyed.
 - Limited coverage.
 - Does not directly inflict damage.
+
+![[Banshee.png|326]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Melusi|Operator profile: Melusi]]
+- [[references|References]]

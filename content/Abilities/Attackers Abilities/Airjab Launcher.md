@@ -29,3 +29,12 @@ title: Airjab Launcher
 - Does not directly eliminate opponents.
 
 ![[operator-video-ability-nomad.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Nomad|Operator profile: Nomad]]
+- [[references|References]]

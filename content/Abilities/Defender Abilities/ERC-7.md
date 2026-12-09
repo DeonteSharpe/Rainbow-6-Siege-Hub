@@ -26,3 +26,14 @@ title: ERC-7
 - Does not hide him from direct sight.
 - Interference signals his presence.
 - Limited activation duration.
+
+![[ERC-7.png|580]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Vigil|Operator profile: Vigil]]
+- [[references|References]]

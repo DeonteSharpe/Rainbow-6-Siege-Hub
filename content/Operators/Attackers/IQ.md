@@ -16,3 +16,12 @@ title: IQ
 >Her analytical thinking is complemented by wide-ranging intellectual interests.
 
 ![[iq.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Electronics Detector|Unique ability: Electronics Detector]]
+- [[references|References]]

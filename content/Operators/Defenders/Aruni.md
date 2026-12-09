@@ -16,3 +16,12 @@ title: Aruni
 >Her story emphasizes resilience and concern for vulnerable people. Her connection to Thermite predates her association with Nighthaven.
 
 ![[aruni.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Surya Gate|Unique ability: Surya Gate]]
+- [[references|References]]

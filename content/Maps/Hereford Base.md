@@ -13,4 +13,12 @@ title: Hereford Base
 
 >This SAS training ground contains plywood targets, sandbags, barbed wire and other training obstacles. It represents the traditional siege experience.
 
-![[r6-maps-video-hereford.avif]]
+![[r6-maps-video-hereford.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

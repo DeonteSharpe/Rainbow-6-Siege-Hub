@@ -16,3 +16,12 @@ title: Blackbeard
 >He is drawn to challenges and takes pride in his military identity.
 
 ![[blackbeard.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/H.U.L.L. Adaptable Shield|Unique ability: H.U.L.L. Adaptable Shield]]
+- [[references|References]]

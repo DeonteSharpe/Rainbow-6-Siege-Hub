@@ -16,3 +16,12 @@ title: Rauora
 >Further details of her personal history require verification.
 
 ![[rauora.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/D.O.M. Panel Launcher|Unique ability: D.O.M. Panel Launcher]]
+- [[references|References]]

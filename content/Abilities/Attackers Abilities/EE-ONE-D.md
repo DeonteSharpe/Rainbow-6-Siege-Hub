@@ -29,3 +29,12 @@ title: EE-ONE-D
 - Stationary defenders can avoid detection.
 
 ![[r6-operator-lion-gadget.png|630]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Lion|Operator profile: Lion]]
+- [[references|References]]

@@ -11,8 +11,16 @@ This section focuses on the competitive side of Rainbow Six Siege, including Ran
 
 > Check out these sub pages down below
 
-* [[Understanding Ranked Mode]]
-* [[Tips for Improving Your Rank in Rainbow Six Siege]]
-* [[How the Ranking system Works]]
-* [[The Importance of Teamwork in Rainbow Six Siege Ranked]]
-* [[Rank Divisions]]
+* [[competitive Play/Understanding Ranked Mode|Understanding Ranked Mode]]
+* [[competitive Play/Tips for Improving Your Rank in Rainbow Six Siege|Tips for Improving Your Rank in Rainbow Six Siege]]
+* [[competitive Play/How the Ranking system Works|How the Ranking system Works]]
+* [[competitive Play/The Importance of Teamwork in Rainbow Six Siege Ranked|The Importance of Teamwork in Rainbow Six Siege Ranked]]
+* [[competitive Play/Rank Divisions|Rank Divisions]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

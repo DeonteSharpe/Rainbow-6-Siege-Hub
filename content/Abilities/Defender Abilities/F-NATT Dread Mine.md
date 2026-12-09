@@ -26,3 +26,14 @@ title: F-NATT Dread Mine
 - Can be disabled or destroyed.
 - Limited active devices.
 - Effects depend on proximity.
+
+![[Dread_Mine.png|358]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Fenrir|Operator profile: Fenrir]]
+- [[references|References]]

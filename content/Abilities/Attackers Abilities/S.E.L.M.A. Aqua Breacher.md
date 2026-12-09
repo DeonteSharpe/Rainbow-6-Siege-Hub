@@ -28,3 +28,12 @@ title: S.E.L.M.A. Aqua Breacher
 - Can be destroyed before completing its breaching process.
 
 ![[r6s-operators-ability-ace.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Ace|Operator profile: Ace]]
+- [[references|References]]

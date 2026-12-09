@@ -30,6 +30,15 @@ Players should also remember that losing matches is part of the learning process
 
 > Focus on becoming a better player instead of worrying about winning every single match.
 
-Overall, improving your rank requires time and effort. Players who practice regularly, understand the maps, and work with teammates can gradually become more confident and successful in Ranked [[Games Modes/index|mode]].
+Overall, improving your rank requires time and effort. Players who practice regularly, understand the maps, and work with teammates can gradually become more confident and successful in Ranked [[Game Modes/index|mode]].
 
 ![[assets/TSledge.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[competitive Play/index|Competitive Play]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

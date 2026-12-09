@@ -29,3 +29,12 @@ title: BU-GI Auto Breacher
 - Can be destroyed by appropriate countermeasures.
 
 ![[ram-gameplay.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Ram|Operator profile: Ram]]
+- [[references|References]]

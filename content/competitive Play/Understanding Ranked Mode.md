@@ -10,7 +10,7 @@ Players must work together to attack or defend objectives while making decisions
 
 ## How Ranked Matches Work
 
-Ranked matches use the Bomb [[Games Modes/index|game mode]], where two teams compete as attackers and defenders. The attacking team must locate the bomb sites and attempt to plant the defuser or eliminate the defending team.
+Ranked matches use the Bomb [[Game Modes/index|game mode]], where two teams compete as attackers and defenders. The attacking team must locate the bomb sites and attempt to plant the defuser or eliminate the defending team.
 
 The defending team must protect the bomb sites, prevent the defuser from being planted, or disable it if the attackers successfully plant it.
 
@@ -37,7 +37,15 @@ Ranked also encourages players to develop better strategies and become familiar 
 
 For example, attackers may need to coordinate their gadgets to enter a defended room, while defenders must work together to protect important areas.
 
-> Ranked [[Games Modes/index|Mode]] is not just about winning gunfights. It is about using [[The Importance of Teamwork in Rainbow Six Siege Ranked|teamwork]], strategy, and information to complete the objective.
+> Ranked [[Game Modes/index|Mode]] is not just about winning gunfights. It is about using [[competitive Play/The Importance of Teamwork in Rainbow Six Siege Ranked|teamwork]], strategy, and information to complete the objective.
 
-Overall, Ranked [[Games Modes/index|Mode]] gives Rainbow Six Siege players an opportunity to test their skills, [[Tips for Improving Your Rank in Rainbow Six Siege|improve their gameplay]], and compete against other players.
+Overall, Ranked [[Game Modes/index|Mode]] gives Rainbow Six Siege players an opportunity to test their skills, [[competitive Play/Tips for Improving Your Rank in Rainbow Six Siege|improve their gameplay]], and compete against other players.
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[competitive Play/index|Competitive Play]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

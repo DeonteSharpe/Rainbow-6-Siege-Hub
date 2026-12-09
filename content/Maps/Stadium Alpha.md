@@ -13,4 +13,12 @@ title: Stadium Alpha
 
 >This stadium map was updated to improve competitive play. Previously bulletproof windows became destructible, while layout and destruction changes improved navigation and increased the challenge for attackers.
 
-![[R6S_Stadium_Alpha_screenshot.avif]]
+![[R6S_Stadium_Alpha_screenshot.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Bandit
 >His experiences help explain his guarded attitude and unconventional behavior. His undercover history distinguishes him from colleagues whose careers were spent primarily in uniform.
 
 ![[bandit.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Shock Wire|Unique ability: Shock Wire]]
+- [[references|References]]

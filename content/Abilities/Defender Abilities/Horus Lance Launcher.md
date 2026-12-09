@@ -26,3 +26,16 @@ title: Horus Lance Launcher
 - Limited ammunition.
 - Flames expire.
 - Shield users can remove attached lances.
+
+
+
+![[horus lance.png|514]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Noor|Operator profile: Noor]]
+- [[references|References]]

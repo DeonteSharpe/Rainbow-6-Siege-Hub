@@ -26,3 +26,15 @@ title: T.R.I.P. Connector
 - Connectors can be destroyed.
 - Requires suitable placement.
 - Does not physically block entry.
+
+
+![[T.R.I.P.-Connector.png|362]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Denari|Operator profile: Denari]]
+- [[references|References]]

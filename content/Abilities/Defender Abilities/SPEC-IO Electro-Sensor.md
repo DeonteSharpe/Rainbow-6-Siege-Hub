@@ -26,3 +26,15 @@ title: SPEC-IO Electro-Sensor
 - Limited operating conditions.
 - Does not directly destroy gadgets.
 - Requires proximity.
+
+
+![[spec.png|517]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Solis|Operator profile: Solis]]
+- [[references|References]]

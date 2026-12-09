@@ -16,3 +16,12 @@ title: Goyo
 >His relationship with Amaru is an important part of his personal history. His background gives his commitment to protecting others a particularly personal dimension.
 
 ![[goyo.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Volcán Canister|Unique ability: Volcán Canister]]
+- [[references|References]]

@@ -29,3 +29,12 @@ title: DeathMARK Tracker
 - Restricts Deimos to his specialized revolver during tracking.
 
 ![[R6S_DeadlyOmen_OperatorGameplay_h264-100-.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Deimos|Operator profile: Deimos]]
+- [[references|References]]

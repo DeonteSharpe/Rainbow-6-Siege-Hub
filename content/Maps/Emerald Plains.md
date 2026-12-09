@@ -14,3 +14,11 @@ title: Emerald Plains
 >Set among Northern Ireland's hills, this country club and private ranch features a manor with contemporary downstairs decor and traditional upstairs styling. The contrast helps distinguish the floors.
 
 ![[r6s_maps_emeraldplains.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Finka
 >She approaches adversity through discipline and scientific curiosity.
 
 ![[finka.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Adrenal Surge|Unique ability: Adrenal Surge]]
+- [[references|References]]

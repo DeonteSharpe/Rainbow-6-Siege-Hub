@@ -42,4 +42,13 @@ Defenders can also combine gadgets to slow down attackers and protect important 
 
 > A team that communicates and works together can often perform better than a group of skilled players who refuse to cooperate.
 
-Overall, teamwork is a major part of success in Ranked Mode. Players who support each other, share information, and communicate clearly have a better chance of winning matches and [[Tips for Improving Your Rank in Rainbow Six Siege|improving]] their ranks.
+Overall, teamwork is a major part of success in Ranked Mode. Players who support each other, share information, and communicate clearly have a better chance of winning matches and [[competitive Play/Tips for Improving Your Rank in Rainbow Six Siege|improving]] their ranks.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[competitive Play/index|Competitive Play]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

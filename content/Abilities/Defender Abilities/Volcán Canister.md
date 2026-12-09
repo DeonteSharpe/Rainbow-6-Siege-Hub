@@ -26,3 +26,15 @@ title: Volcán Canister
 - Can harm defenders.
 - Attackers can trigger them.
 - Fire eventually expires.
+
+
+![[Volcan canisters.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Goyo|Operator profile: Goyo]]
+- [[references|References]]

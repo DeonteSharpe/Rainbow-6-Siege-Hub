@@ -13,4 +13,12 @@ title: Tower
 
 >A rescue mission unfolds in the snowy Mok Myeok Tower, a modern communications and observation structure overlooking Seoul. Its height and multiple levels define the environment.
 
-![[R6S_Tower_screenshot.avif]]
+![[R6S_Tower_screenshot.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

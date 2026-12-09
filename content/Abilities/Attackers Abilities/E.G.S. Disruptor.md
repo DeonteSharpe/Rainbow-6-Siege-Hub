@@ -31,3 +31,12 @@ title: Electronic Gear Scanner Disruptor
 - Does not directly destroy reinforced surfaces.
 
 ![[R6S-thatcher-unique-ability.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Thatcher|Operator profile: Thatcher]]
+- [[references|References]]

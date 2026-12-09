@@ -29,3 +29,12 @@ title: Candela
 - Flash effectiveness depends on positioning and obstacles.
 
 ![[R6-operators-gadget-ying.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Ying|Operator profile: Ying]]
+- [[references|References]]

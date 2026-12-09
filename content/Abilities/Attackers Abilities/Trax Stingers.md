@@ -29,3 +29,12 @@ title: Trax Stingers
 - Does not completely prevent defenders from advancing.
 
 ![[operator-video-ability-gridlock.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Gridlock|Operator profile: Gridlock]]
+- [[references|References]]

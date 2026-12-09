@@ -43,3 +43,12 @@ title: Jegeo Payload
 - Access to hacked surveillance cameras is temporary.
 
 ![[Y11s2_Broll_Dokkaebi.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Dokkaebi|Operator profile: Dokkaebi]]
+- [[references|References]]

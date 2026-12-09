@@ -16,3 +16,12 @@ title: Castle
 >Campbell is portrayed as approachable and cooperative, with an interest in maintaining relationships within the team. His police background informs his emphasis on protecting others.
 
 ![[castle.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Armor Panel|Unique ability: Armor Panel]]
+- [[references|References]]

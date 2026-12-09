@@ -13,4 +13,12 @@ title: Coastline
 
 >Rainbow responds to a threat on Ibiza's rocky coast. Balearic ruins and lively bars surround a holiday destination transformed into a fast-paced combat environment.
 
-![[r6s-maps-coastline-main.avif]]
+![[r6s-maps-coastline-main.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

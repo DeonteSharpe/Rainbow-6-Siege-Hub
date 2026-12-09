@@ -26,3 +26,14 @@ title: CCE Shield
 - Vulnerable to flanking.
 - Electrical effects are limited.
 - Requires coordination.
+
+![[CCE.png|524]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Clash|Operator profile: Clash]]
+- [[references|References]]

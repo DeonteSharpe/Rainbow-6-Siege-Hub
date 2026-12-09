@@ -29,3 +29,12 @@ title: RCE-Ratero Charge
 - Has a limited operating period.
 
 ![[r6s-operators-ability-flores.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Flores|Operator profile: Flores]]
+- [[references|References]]

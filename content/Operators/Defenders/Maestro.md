@@ -16,3 +16,12 @@ title: Maestro
 >His outgoing manner contrasts with his extensive professional experience. He is portrayed as confident, sociable and comfortable taking responsibility within a group.
 
 ![[maestro.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Evil Eye|Unique ability: Evil Eye]]
+- [[references|References]]

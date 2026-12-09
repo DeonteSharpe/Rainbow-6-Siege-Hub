@@ -26,3 +26,14 @@ title: Cardiac Sensor
 - Limited range.
 - Cannot fire while scanning.
 - Can be detected by electronic scanners.
+
+![[Heartbeat_Sensor_Siege.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Pulse|Operator profile: Pulse]]
+- [[references|References]]

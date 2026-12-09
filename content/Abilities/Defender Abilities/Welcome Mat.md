@@ -26,3 +26,14 @@ title: Welcome Mat
 - Visible and destructible.
 - Victims may escape.
 - Limited supply.
+
+![[Welcome mat.png|595]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Frost|Operator profile: Frost]]
+- [[references|References]]

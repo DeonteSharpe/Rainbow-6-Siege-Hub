@@ -29,3 +29,12 @@ title: KS79 Lifeline
 - Projectiles can be intercepted by defensive equipment.
 
 ![[R6-operators-gadget-zofia.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Zofia|Operator profile: Zofia]]
+- [[references|References]]

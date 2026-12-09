@@ -26,3 +26,15 @@ title: Gu Mine
 - Can be discovered and destroyed.
 - Limited availability.
 - Effects can be removed.
+
+
+![[Gu mine.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Lesion|Operator profile: Lesion]]
+- [[references|References]]

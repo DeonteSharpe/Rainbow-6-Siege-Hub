@@ -26,3 +26,14 @@ title: Entry Denial Device
 - Can be spotted and destroyed.
 - Limited supply.
 - Requires suitable frames.
+
+![[EED.png|611]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Kapkan|Operator profile: Kapkan]]
+- [[references|References]]

@@ -29,3 +29,12 @@ title: Extendable Shield
 - Explosives and certain abilities can disrupt his protection.
 
 ![[Monty_shield.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Montagne|Operator profile: Montagne]]
+- [[references|References]]

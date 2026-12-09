@@ -16,3 +16,12 @@ title: Osa
 >She is imaginative and strongly invested in her creative independence.
 
 ![[osa.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Talon-8 Clear Shield|Unique ability: Talon-8 Clear Shield]]
+- [[references|References]]

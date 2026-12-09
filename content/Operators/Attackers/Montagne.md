@@ -16,3 +16,12 @@ title: Montagne
 >He is dependable and places the safety of others above personal recognition.
 
 ![[montagne.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Extendable Shield|Unique ability: Extendable Shield]]
+- [[references|References]]

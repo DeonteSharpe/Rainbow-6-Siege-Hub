@@ -17,3 +17,12 @@ title: Kapkan
 
 
 ![[kapkan.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Entry Denial Device|Unique ability: Entry Denial Device]]
+- [[references|References]]

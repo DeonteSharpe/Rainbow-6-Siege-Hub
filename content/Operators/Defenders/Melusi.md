@@ -16,3 +16,12 @@ title: Melusi
 >Conservation is a personal commitment rather than simply a career assignment for her. Her story connects military service with the protection of communities and natural habitats.
 
 ![[melusi.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Banshee Sonic Defense|Unique ability: Banshee Sonic Defense]]
+- [[references|References]]

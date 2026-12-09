@@ -26,3 +26,14 @@ title: Glance Smart Glasses
 - Limited active duration.
 - Movement affects smoke visibility.
 - Does not provide ballistic protection.
+
+![[Smartglasses.png|253]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Warden|Operator profile: Warden]]
+- [[references|References]]

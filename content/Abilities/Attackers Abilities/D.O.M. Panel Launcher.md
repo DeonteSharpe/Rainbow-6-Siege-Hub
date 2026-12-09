@@ -29,3 +29,12 @@ title: D.O.M. Panel Launcher
 - Vulnerable to certain destructive countermeasures.
 
 ![[r6s-rauora-gadget.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Rauora|Operator profile: Rauora]]
+- [[references|References]]

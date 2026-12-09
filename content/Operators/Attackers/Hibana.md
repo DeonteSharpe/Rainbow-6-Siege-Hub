@@ -16,3 +16,12 @@ title: Hibana
 >She values precision, discipline and cooperation across national boundaries.
 
 ![[hibana.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/X-KAIROS|Unique ability: X-KAIROS]]
+- [[references|References]]

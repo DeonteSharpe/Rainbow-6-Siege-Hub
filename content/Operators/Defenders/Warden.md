@@ -17,3 +17,11 @@ title: Warden
 
 ![[warden.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Glance Smart Glasses|Unique ability: Glance Smart Glasses]]
+- [[references|References]]

@@ -26,3 +26,14 @@ title: Black Mirror
 - Can be compromised.
 - Requires suitable walls.
 - Opening it can expose defenders.
+
+![[BlackMirror.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Mira|Operator profile: Mira]]
+- [[references|References]]

@@ -13,4 +13,12 @@ title: Outback
 
 >Inspired by remote Australian highways, Outback celebrates the service stations and motels of the continent's interior, including their local character and distinctive food offerings.
 
-![[r6-maps-video-outback.avif]]
+![[r6-maps-video-outback.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

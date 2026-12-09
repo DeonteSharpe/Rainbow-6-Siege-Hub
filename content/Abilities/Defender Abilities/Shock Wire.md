@@ -26,3 +26,14 @@ title: Shock Wire
 - Vulnerable to EMP effects.
 - Batteries can be destroyed.
 - Requires compatible objects.
+
+![[Shock Wire.png|529]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Bandit|Operator profile: Bandit]]
+- [[references|References]]

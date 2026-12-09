@@ -27,3 +27,12 @@ title: HEL Presence Reduction
 - Does not make Nøkk invisible to defenders directly.
 - Certain actions can reveal her presence.
 - Has a limited active duration.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Nøkk|Operator profile: Nøkk]]
+- [[references|References]]

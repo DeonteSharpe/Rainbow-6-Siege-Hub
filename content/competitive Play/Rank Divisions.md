@@ -21,7 +21,7 @@ The main competitive ranks in Rainbow Six Siege are:
 7. **Diamond** – One of the highest competitive ranks.
 8. **Champion** – The highest competitive rank in Rainbow Six Siege.
 
-Most ranks have five smaller divisions. Players move through these divisions by [[How the Ranking system Works|earning Ranked Points]] from winning matches.
+Most ranks have five smaller divisions. Players move through these divisions by [[competitive Play/How the Ranking system Works|earning Ranked Points]] from winning matches.
 
 ### Rainbow Six Siege Rank Icons
 
@@ -33,6 +33,15 @@ Most ranks have five smaller divisions. Players move through these divisions by 
 
 Rank divisions give players smaller goals to work toward instead of focusing only on reaching Champion. For example, someone in Silver might focus on reaching Gold before thinking about Platinum.
 
-Players should also understand that a rank does not always represent every skill they have. Some players may be great at communication but struggle with aiming, while others may be skilled at winning gunfights but have difficulty working with [[The Importance of Teamwork in Rainbow Six Siege Ranked|teamates]].
+Players should also understand that a rank does not always represent every skill they have. Some players may be great at communication but struggle with aiming, while others may be skilled at winning gunfights but have difficulty working with [[competitive Play/The Importance of Teamwork in Rainbow Six Siege Ranked|teamates]].
 
 Overall, rank divisions make competitive progression easier to follow and give players a reason to continue improving throughout the season.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[competitive Play/index|Competitive Play]]
+- [[Game Modes/index|Game Modes]]
+- [[references|References]]

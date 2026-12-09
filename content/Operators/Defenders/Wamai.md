@@ -16,3 +16,12 @@ title: Wamai
 >He is portrayed as introspective and interested in exploring the limits of human ability. His relationship with Nighthaven is a significant part of his affiliation.
 
 ![[wamai.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Mag-NET System|Unique ability: Mag-NET System]]
+- [[references|References]]

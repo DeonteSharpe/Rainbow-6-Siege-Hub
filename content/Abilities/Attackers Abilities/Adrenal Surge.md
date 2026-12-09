@@ -29,3 +29,12 @@ title: Adrenal Surge
 - Does not prevent attackers from receiving damage.
 
 ![[R6-operator-finka-gadget.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Finka|Operator profile: Finka]]
+- [[references|References]]

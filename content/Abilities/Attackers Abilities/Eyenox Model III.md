@@ -23,3 +23,12 @@ title: Eyenox Model III
 - Supports coordinated team searches.
 
 ![[R6-operators-gadget-jackal.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Jackal|Operator profile: Jackal]]
+- [[references|References]]

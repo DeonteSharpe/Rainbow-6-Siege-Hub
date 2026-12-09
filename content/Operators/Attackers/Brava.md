@@ -16,3 +16,12 @@ title: Brava
 >Her sense of responsibility and empathy shape her approach to service.
 
 ![[brava.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Kludge Drone|Unique ability: Kludge Drone]]
+- [[references|References]]

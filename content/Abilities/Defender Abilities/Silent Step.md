@@ -26,3 +26,12 @@ title: Silent Step
 - Interrogation leaves her vulnerable.
 - Requires a downed opponent for interrogation.
 - Stealth is not invisibility.
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Caveira|Operator profile: Caveira]]
+- [[references|References]]

@@ -15,4 +15,11 @@ title: Jäger
 
 >He is enthusiastic about technical subjects and often approaches problems through experimentation. His upbringing helps explain his interest in understanding how machines work.
 
+---
 
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Active Defense System|Unique ability: Active Defense System]]
+- [[references|References]]

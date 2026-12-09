@@ -26,3 +26,15 @@ title: Signal Disruptor
 - Limited coverage.
 - Vulnerable to EMPs.
 - Can be destroyed.
+
+
+![[Disruptor.png|453]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Mute|Operator profile: Mute]]
+- [[references|References]]

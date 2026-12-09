@@ -16,3 +16,12 @@ title: Thermite
 >He is resilient and places considerable trust in his teammates.
 
 ![[thermite.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Exothermic Charge|Unique ability: Exothermic Charge]]
+- [[references|References]]

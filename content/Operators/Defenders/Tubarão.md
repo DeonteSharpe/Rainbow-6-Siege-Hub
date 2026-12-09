@@ -17,3 +17,11 @@ title: Tubarão
 
 ![[tubarao.png]]
 
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Zoto Canister|Unique ability: Zoto Canister]]
+- [[references|References]]

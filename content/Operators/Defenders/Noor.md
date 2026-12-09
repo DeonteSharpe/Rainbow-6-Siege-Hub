@@ -16,3 +16,12 @@ title: Noor
 >A reliable individual psychological summary could not be established.
 
 ![[Noor.png|510]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Horus Lance Launcher|Unique ability: Horus Lance Launcher]]
+- [[references|References]]

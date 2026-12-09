@@ -16,3 +16,12 @@ title: Maverick
 >He is independent and guarded about parts of his past.
 
 ![[maverick.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Breaching Torch|Unique ability: Breaching Torch]]
+- [[references|References]]

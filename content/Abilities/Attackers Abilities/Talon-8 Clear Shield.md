@@ -29,3 +29,12 @@ title: Talon-8 Clear Shield
 - Its transparent surface can be obstructed.
 
 ![[Y6S3-Reveal-Osa.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Osa|Operator profile: Osa]]
+- [[references|References]]

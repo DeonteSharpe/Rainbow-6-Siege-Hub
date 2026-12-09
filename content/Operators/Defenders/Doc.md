@@ -16,3 +16,12 @@ title: Doc
 >His medical ethics are central to his identity. He is concerned with the human cost of conflict and brings a humanitarian perspective to Rainbow.
 
 ![[doc.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/E-Heal Monitor|Unique ability: E-Heal Monitor]]
+- [[references|References]]

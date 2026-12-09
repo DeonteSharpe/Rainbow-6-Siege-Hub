@@ -26,3 +26,14 @@ title: Kiba Barrier
 - Can be destroyed.
 - Limited supply.
 - May obstruct teammates.
+
+![[Kiba Barrier.png|586]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Azami|Operator profile: Azami]]
+- [[references|References]]

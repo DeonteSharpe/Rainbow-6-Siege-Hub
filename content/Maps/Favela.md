@@ -13,4 +13,12 @@ title: Favela
 
 >Rainbow is tasked with restoring control of a Brazilian favela. Colorful buildings, tight streets, elevated viewpoints and destructible exterior walls characterize the neighborhood.
 
-![[R6S_Favela_screenshot.avif]]
+![[R6S_Favela_screenshot.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

@@ -16,3 +16,12 @@ title: Oryx
 >His history is deliberately mysterious. His loyalty to Kaid and his desire for stability after years of hardship are central to his characterization.
 
 ![[oryx.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Remah Dash|Unique ability: Remah Dash]]
+- [[references|References]]

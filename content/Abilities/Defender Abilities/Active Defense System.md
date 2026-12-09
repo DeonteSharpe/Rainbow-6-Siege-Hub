@@ -26,3 +26,14 @@ title: Active Defense System
 - Limited coverage.
 - Can be disabled.
 - Can be overwhelmed.
+
+![[Active Defence System.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Jäger|Operator profile: Jäger]]
+- [[references|References]]

@@ -26,3 +26,15 @@ title: Shumikha Launcher
 - Limited ammunition.
 - Fire expires.
 - Can harm teammates.
+
+
+![[Shumikha.png|552]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Tachanka|Operator profile: Tachanka]]
+- [[references|References]]

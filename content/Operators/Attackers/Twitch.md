@@ -16,3 +16,12 @@ title: Twitch
 >She is inventive and interested in technology that protects human life.
 
 ![[twitch.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Shock Drone|Unique ability: Shock Drone]]
+- [[references|References]]

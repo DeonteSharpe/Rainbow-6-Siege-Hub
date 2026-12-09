@@ -16,3 +16,12 @@ title: Ash
 >Independent and direct, she places considerable value on preparation and accountability.
 
 ![[ash.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Breaching Round|Unique ability: Breaching Round]]
+- [[references|References]]

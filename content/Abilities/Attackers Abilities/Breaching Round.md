@@ -29,3 +29,12 @@ title: Breaching Round
 - Projectiles can be intercepted by defensive equipment.
 
 ![[R6S_Breaching_Round.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Ash|Operator profile: Ash]]
+- [[references|References]]

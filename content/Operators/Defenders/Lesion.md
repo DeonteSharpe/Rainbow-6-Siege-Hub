@@ -16,3 +16,12 @@ title: Lesion
 >His background gives him a practical understanding of hardship and workplace danger. He is generally portrayed as grounded and resourceful.
 
 ![[lesion.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Gu Mine|Unique ability: Gu Mine]]
+- [[references|References]]

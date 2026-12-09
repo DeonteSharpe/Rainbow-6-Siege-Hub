@@ -16,3 +16,12 @@ title: Dokkaebi
 >Creative and unconventional, she frequently challenges established expectations.
 
 ![[dokkaebi.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Jegeo Payload|Unique ability: Jegeo Payload]]
+- [[references|References]]

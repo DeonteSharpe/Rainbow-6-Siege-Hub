@@ -26,3 +26,14 @@ title: Evil Eye
 - Vulnerable when opened.
 - Can be disabled.
 - Limited viewing positions.
+
+![[Evileye.png|578]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Maestro|Operator profile: Maestro]]
+- [[references|References]]

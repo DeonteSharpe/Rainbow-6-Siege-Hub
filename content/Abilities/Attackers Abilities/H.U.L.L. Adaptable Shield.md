@@ -29,3 +29,12 @@ title: "\tH.U.L.L. Adaptable Shield"
 - Weapon usage can expose parts of his body.
 
 ![[r6s-blackbeard-hull-gadget-video.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Blackbeard|Operator profile: Blackbeard]]
+- [[references|References]]

@@ -26,3 +26,14 @@ title: Armor Panel
 - Can be breached.
 - May restrict friendly movement.
 - Requires suitable openings.
+
+![[Armor Panel.png|582]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Castle|Operator profile: Castle]]
+- [[references|References]]

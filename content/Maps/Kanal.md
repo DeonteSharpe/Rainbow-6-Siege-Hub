@@ -13,4 +13,12 @@ title: Kanal
 
 >Located in Hamburg's industrial district, Kanal consists of several buildings connected across waterways. Bridges and elevated viewpoints distinguish its industrial landscape.
 
-![[r6-maps-video-kanal.avif]]
+![[r6-maps-video-kanal.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Maps/index|Maps]]
+- [[references|References]]

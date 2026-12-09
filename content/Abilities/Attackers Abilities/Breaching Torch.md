@@ -29,3 +29,12 @@ title: Breaching Torch
 - Can leave Maverick exposed while operating.
 
 ![[operator-video-small-maverick.mp4]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Attackers/Maverick|Operator profile: Maverick]]
+- [[references|References]]

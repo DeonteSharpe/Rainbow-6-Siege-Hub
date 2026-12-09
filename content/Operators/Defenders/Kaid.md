@@ -16,3 +16,12 @@ title: Kaid
 >He is portrayed as a disciplined and respected mentor. His relationship with younger operators, particularly Nomad, reflects his long experience as a military leader.
 
 ![[kaid.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Rtila Electroclaw|Unique ability: Rtila Electroclaw]]
+- [[references|References]]

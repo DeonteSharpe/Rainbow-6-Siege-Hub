@@ -26,3 +26,15 @@ title: Yokai Drone
 - Drone can be destroyed.
 - Vulnerable to electronic interference.
 - Echo is exposed while controlling it.
+
+
+![[Yokai.png|562]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Echo|Operator profile: Echo]]
+- [[references|References]]

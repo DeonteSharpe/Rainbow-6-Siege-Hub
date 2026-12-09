@@ -16,3 +16,12 @@ title: Mira
 >Her practical upbringing and engineering interests inform her direct, inventive approach. She is an important technical figure in Rainbow's broader organization.
 
 ![[mira.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Black Mirror|Unique ability: Black Mirror]]
+- [[references|References]]

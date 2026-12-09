@@ -16,3 +16,12 @@ title: Nomad
 >She is adventurous and committed to documenting her travels.
 
 ![[nomad.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Airjab Launcher|Unique ability: Airjab Launcher]]
+- [[references|References]]

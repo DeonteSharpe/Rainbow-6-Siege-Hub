@@ -16,3 +16,12 @@ title: Sentry
 >An individual psychological profile is not available in the information used here.
 
 ![[sentry.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Defenders/index|Defenders]]
+- [[Abilities/Defender Abilities/Dual Secondary Gadgets - Sentry|Unique ability: Dual Secondary Gadgets - Sentry]]
+- [[references|References]]

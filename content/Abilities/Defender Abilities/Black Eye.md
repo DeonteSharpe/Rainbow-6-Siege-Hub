@@ -26,3 +26,14 @@ title: Black Eye
 - Can be discovered and destroyed.
 - Limited cameras.
 - External placement has restrictions.
+
+![[Black Eye.png|534]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Abilities/index|Abilities]]
+- [[Operators/Defenders/Valkyrie|Operator profile: Valkyrie]]
+- [[references|References]]

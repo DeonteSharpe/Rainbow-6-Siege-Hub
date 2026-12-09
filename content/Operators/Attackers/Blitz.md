@@ -16,3 +16,12 @@ title: Blitz
 >His humor and outgoing personality help relieve tension among colleagues.
 
 ![[blitz.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Flash Shield|Unique ability: Flash Shield]]
+- [[references|References]]

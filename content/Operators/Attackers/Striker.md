@@ -16,3 +16,12 @@ title: Striker
 >A detailed individual psychological profile is not established here.
 
 ![[striker.png]]
+
+---
+
+#### Related Pages and Navigation
+
+- [[index|Home]]
+- [[Operators/Attackers/index|Attackers]]
+- [[Abilities/Attackers Abilities/Dual Secondary Gadgets|Unique ability: Dual Secondary Gadgets]]
+- [[references|References]]
